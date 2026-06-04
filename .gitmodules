@@ -1,0 +1,9 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:malamdg/yarnlab-frontend.git
+[submodule "api"]
+	path = api
+	url = git@github.com:malamdg/yarnlab-api.git
+[submodule "pattern-worker"]
+	path = pattern-worker
+	url = git@github.com:malamdg/yarnlab-pattern-worker.git
